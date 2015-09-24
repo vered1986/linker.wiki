@@ -7,8 +7,6 @@ If you use LinKeR for any published research, please include the following citat
 **"Learning to Exploit Structured Resources for Lexical Inference"**  
 Vered Shwartz, Omer Levy, Ido Dagan and Jacob Goldberger. CoNLL 2015.
 
+***
 
-
-
-
-
+To start using **LinKeR**, read the [Quick Start](https://github.com/vered1986/linker/wiki/Quick-Start) or the [Detailed Guide](https://github.com/vered1986/linker/wiki/Detailed-Guide).
