@@ -1,3 +1,6 @@
+## Requirements ##
+- Python 2.7 (with numpy and scipy)
+
 ## Usage Instructions ##
 - Clone the repository or download the scripts.
 
